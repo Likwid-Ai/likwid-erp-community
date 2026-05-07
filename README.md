@@ -337,8 +337,8 @@ Open `.env` and set at minimum:
 SECRET_KEY=your-secret-key-here      # generate with: python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
 DEBUG=True                            # set to False in production
 
-# Database (SQLite default — no changes needed for local dev)
-DATABASE_URL=sqlite:///db.sqlite3
+# Database — leave blank to use SQLite (db.sqlite3 in the project root, default)
+# DATABASE_URL=
 
 # Redis (required for Celery)
 REDIS_URL=redis://localhost:6379/0
